@@ -1,2 +1,171 @@
-# VORTEX-12-Crypto-Intelligence-Terminal
-VORTEX 12 is an advanced crypto intelligence terminal featuring real-time market insights, cryptocurrency analytics, portfolio tracking, and powerful trading data visualization in a sleek, futuristic dashboard.
+ <p align="center">
+  <img src="Vortex 12 Crypto Intelligence Dashboard.png" alt="VORTEX 12 | Crypto Intelligence Terminal" width="100%">
+</p>
+
+# VORTEX 12 | Crypto Intelligence Terminal
+
+**An interactive cryptocurrency market intelligence dashboard designed to explore digital asset performance, market trends, and portfolio watchlists through a futuristic trading interface.**
+
+VORTEX 12 is a responsive cryptocurrency analytics dashboard that brings market overview statistics, individual asset performance, price visualization, market heatmaps, and watchlist management into one cohesive experience.
+
+Built around an interactive market intelligence interface, the project combines a multi-asset tracking system, dynamic price charts, market distribution visualization, and customizable asset filtering.
+
+The project explores how modern front-end technologies can transform complex cryptocurrency market information into an organized, visually engaging, and interactive dashboard.
+
+<p align="center">
+  <img src="VORTEX-12-Crypto-Intelligence-Terminal.png" alt="VORTEX 12 | Crypto Market Dashboard Showcase" width="100%">
+</p>
+
+## ✨ Features
+
+- Interactive cryptocurrency market overview
+- Tracking of 12 major digital assets
+- Total market capitalization indicators
+- Simulated 24-hour trading volume statistics
+- Bullish and bearish asset indicators
+- Interactive cryptocurrency selection
+- Dynamic asset price visualization
+- Multiple chart timeframes (1H, 4H, 1D, 1W, 1M)
+- Interactive SVG-based price chart
+- Chart hover interactions and price tooltips
+- 24-hour high and low statistics
+- Individual asset volume and market capitalization
+- Interactive market performance heatmap
+- Positive and negative performance indicators
+- Dynamic cryptocurrency watchlist
+- Asset search by name and symbol
+- Asset sorting by price, performance, volume, and name
+- Gainers and losers filtering
+- Favorites management
+- Local storage persistence for favorite assets
+- Dynamic market simulation engine
+- Automatic simulated market updates every 3 seconds
+- Responsive dashboard layout
+- Interactive sidebar navigation
+- Custom SVG-based visual elements
+- Smooth transitions and UI animations
+- Reduced-motion accessibility support
+
+## 🛠️ Built With
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- SVG
+- CSS Grid & Flexbox
+- Google Fonts
+- Orbitron
+- DM Mono
+- Inter
+- Local Storage API
+- Responsive Web Design
+- CSS Animations & Transitions
+- ResizeObserver API
+
+## 🎨 Creative Direction
+
+VORTEX 12 explores the intersection of cryptocurrency analytics, financial data visualization, and futuristic dashboard design.
+
+The visual identity combines a deep black interface, neon lime accents, electric purple highlights, subtle ambient lighting, and technical typography.
+
+The interface is organized around four main perspectives:
+
+- **Market Overview:** A high-level view of total market capitalization, simulated trading volume, and bullish versus bearish asset distribution.
+- **Market Intelligence:** An interactive asset performance dashboard with selectable cryptocurrencies, price charts, multiple timeframes, and detailed market statistics.
+- **Asset Heatmap:** A visual representation of the 24-hour performance of tracked digital assets, highlighting positive and negative market movements.
+- **Market Watchlist:** A searchable and sortable cryptocurrency table with gainers, losers, favorites, and individual asset selection.
+
+The experience prioritizes information clarity, interactive exploration, and visual consistency while maintaining a responsive layout.
+
+> **Analyze. Track. Explore.**
+
+## 🎯 Project Purpose
+
+The purpose of VORTEX 12 is to explore how modern front-end technologies can be used to build an interactive cryptocurrency market intelligence experience without relying on a frontend framework.
+
+The project focuses on:
+
+- Cryptocurrency dashboard interface design
+- Financial data visualization
+- Digital asset tracking
+- Interactive chart development
+- Market performance analysis
+- Dynamic data rendering
+- Watchlist and favorites management
+- Local storage integration
+- Responsive dashboard development
+- Interactive JavaScript architecture
+- Modern dark-themed UI/UX design
+
+VORTEX 12 demonstrates how HTML, CSS, JavaScript, and SVG can be combined to create a feature-rich cryptocurrency dashboard with dynamic interactions and a simulated market environment.
+
+**Data Note:** VORTEX 12 is a front-end demonstration project that uses illustrative and simulated cryptocurrency market data. It is not connected to live cryptocurrency exchanges, real-time market data APIs, or trading services. Market prices, trading volumes, market capitalization values, and performance statistics are generated by the built-in simulation engine. This project does not execute trades or provide financial advice.
+
+## 📁 Project Structure
+
+```text
+VORTEX-12-Crypto-Intelligence-Terminal/
+├── index.html
+├── style.css
+├── script.js
+├── Vortex 12 Crypto Intelligence Dashboard.png
+├── VORTEX-12-Crypto-Intelligence-Terminal.png
+├── LICENSE
+└── README.md
+```
+
+The project uses a browser-based structure with separate HTML, CSS, and JavaScript files.
+
+- `index.html` defines the dashboard structure and interface components.
+- `style.css` contains the visual styling, responsive layouts, animations, and theme.
+- `script.js` manages cryptocurrency data, chart rendering, market simulation, watchlist interactions, filtering, sorting, and favorites.
+- `Vortex 12 Crypto Intelligence Dashboard.png` is the primary project cover.
+- `VORTEX-12-Crypto-Intelligence-Terminal.png` presents the main dashboard showcase.
+
+The project runs directly in a modern browser without requiring a build process or additional installation steps.
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Starvixhub/VORTEX-12-Crypto-Intelligence-Terminal.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd VORTEX-12-Crypto-Intelligence-Terminal
+```
+
+Open `index.html` in your browser to explore the interactive dashboard.
+
+No frontend framework, package installation, or build tools are required.
+
+The project can also be deployed using GitHub Pages.
+
+## 🌐 Live Demo
+
+- 🌐 [**GitHub Pages**](https://starvixhub.github.io/VORTEX-12-Crypto-Intelligence-Terminal/)
+- 🎨 [**CodePen**](https://codepen.io/editor/sinarezaei/pen/01a26c39-b82d-7843-9272-2ca3a9ecb7d6)
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+See the [LICENSE](https://github.com/Starvixhub/VORTEX-12-Crypto-Intelligence-Terminal/blob/main/LICENSE) file for the full license text.
+
+---
+
+## Design & Development
+
+**STARVIXDEV** | **StarvixHub**
+
+Designed & Developed by **Sina Rezaei**.
+
+- 🌐 [StarvixDev](https://starvixdev.github.io/)
+- 🚀 [StarvixHub](https://starvixhub.github.io/)
+
+Part of the StarvixHub creative development collection.
+
+© 2026 Sina Rezaei. All rights reserved.
